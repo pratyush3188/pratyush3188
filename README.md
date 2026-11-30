@@ -93,12 +93,12 @@ I'm **Pratyush**, a Computer Science (AI/DS) student who loves creating products
 
 <div align="center">
 <a href="https://github.com/pratyush3188">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=pratyush3188&bg_color=0a0118&color=7c4dff&line=a68aff&point=ffffff&area=true&hide_border=true&area_color=2d1b5e" alt="Activity Graph" width="100%"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=pratyush3188&bg_color=0a0118&color=7c4dff&line=a68aff&point=ffffff&area=true&hide_border=true&area_color=2d1b5e" alt="Activity Graph" width="100%"/>
 </a>
 </div>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=pratyush3188&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff&count_private=true&include_all_commits=true&border_radius=10" />
+  <img src="https://github-stats-extended.vercel.app/api?username=pratyush3188&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff&count_private=true&include_all_commits=true&border_radius=10" />
   <img src="https://streak-stats.demolab.com/?user=pratyush3188&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=ffffff&dates=ffffff&border_radius=10" />
 </p>
 
