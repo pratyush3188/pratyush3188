@@ -112,7 +112,6 @@ I'm **Pratyush**, a Computer Science (AI/DS) student who loves creating products
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=pratyush3188&theme=radical" />
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=pratyush3188&theme=radical&utcOffset=5.5" />
 </p>
 
