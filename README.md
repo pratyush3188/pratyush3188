@@ -98,7 +98,7 @@ I'm **Pratyush**, a Computer Science (AI/DS) student who loves creating products
 </div>
 
 <p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=pratyush3188&show_icons=true&theme=radical&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=ffffff&count_private=true&include_all_commits=true&border_radius=10" />
+  <img src="./assets/stats.svg" />
   <img src="https://streak-stats.demolab.com/?user=pratyush3188&theme=radical&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=FF6B6B&currStreakLabel=FF6B6B&sideLabels=ffffff&dates=ffffff&border_radius=10" />
 </p>
 
